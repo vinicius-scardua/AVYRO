@@ -9,6 +9,12 @@ The project started with a personal need: bringing financial information togethe
 
 Rather than building another expense tracker, the goal was to develop a more complete financial management experience.
 
+## Product Preview
+
+![AVYRO Overview](assets/screenshots/overview.png)
+
+*Screenshot featuring real financial data, anonymized for portfolio demonstration.*
+
 ---
 
 ## 1. The Problem
@@ -95,15 +101,36 @@ An independent multi-user version created to explore the transition from a perso
 
 This version is being introduced to a small group of users for practical feedback and further evaluation.
 
-## 7. Privacy & Demonstration
+## 7. Documentation
+
+The repository includes documentation covering the product's strategy, requirements, business rules, development process, and technical organization.
+
+| Document | Description |
+|---|---|
+| [Product Overview](docs/PRODUCT_OVERVIEW.md) | Product vision, audience, and value proposition |
+| [Business Rules](docs/BUSINESS_RULES.md) | Financial logic and operational rules |
+| [Product Decisions](docs/PRODUCT_DECISIONS.md) | Key product decisions and their rationale |
+| [Product Requirements](docs/PRODUCT_REQUIREMENTS.md) | Functional and non-functional requirements |
+| [Feature Prioritization](docs/FEATURE_PRIORITIZATION.md) | Prioritization principles and framework |
+| [Development Process](docs/DEVELOPMENT_PROCESS.md) | Product development approach |
+| [User Flows](docs/USER_FLOWS.md) | Main user journeys and interactions |
+| [Technical Overview](docs/TECHNICAL_OVERVIEW.md) | Technology stack and technical organization |
+| [Testing & Validation](docs/TESTING_AND_VALIDATION.md) | Testing and validation strategy |
+| [Project History](docs/PROJECT_HISTORY.md) | Product evolution and lessons learned |
+| [Known Limitations](docs/KNOWN_LIMITATIONS.md) | Current limitations and considerations |
+
+See the [Product Roadmap](ROADMAP.md) for planned improvements and future development priorities.
+
+## 8. Privacy & Demonstration
 
 This repository is intended for portfolio and demonstration purposes.
 
-- All demonstration financial records must be fictional.
-- No personal financial records, credentials, or private user information are included.
-- The portfolio documentation focuses on product decisions, architecture, development, and learning outcomes.
+- Screenshots may contain real financial values that have been anonymized for demonstration.
+- Personal names, financial institutions, and identifiable information are removed from published screenshots.
+- No credentials, private account information, or personal financial records are included in the repository.
+- The documentation focuses on product decisions, architecture, development, and learning outcomes.
 
-## 8. Project Status
+## 9. Project Status
 
 **Active development and user validation.**
 
