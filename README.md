@@ -1,52 +1,114 @@
 # AVYRO
-A Personal Finance Management Platform focused on privacy, usability and structured financial organization.
+### Your money, your plans, your pace.
 
+**A Personal Finance Management Platform | Product Case Study**
 
-AVYRO is a personal finance management platform designed to transform financial data into clear, actionable insights through structured organization, interactive dashboards, and automated calculations.
+AVYRO is an independent digital product initiative designed to simplify personal financial management through structured data, meaningful insights, and an intuitive user experience.
 
-The Problem
+The project started with a personal need: bringing financial information together in one place and turning it into something easier to understand, organize, and act upon.
 
-Financial information is often scattered across spreadsheets and disconnected tools, making it difficult to understand spending patterns, track future installments, manage budgets, and evaluate the real financial impact of travel expenses.
+Rather than building another expense tracker, the goal was to develop a more complete financial management experience.
 
-The Solution
+---
 
-AVYRO brings financial management into a single platform, combining:
+## 1. The Problem
 
-* Financial transaction management (CRUD).
-* Category-based budgeting.
-* Automated installment tracking.
-* Travel expense management.
-* Financial insights and historical comparisons.
+Personal financial information is often scattered across spreadsheets, banking applications, notes, and disconnected tools.
 
-Key Metrics
+This fragmentation makes it difficult to:
 
-The platform provides visual insights into:
+- Understand actual monthly financial performance.
+- Track recurring expenses and future installments.
+- Plan budgets and monitor spending categories.
+- Manage shared expenses and reimbursements.
+- Evaluate travel costs without losing visibility of everyday finances.
+- Compare financial performance over time.
 
-* Account balance.
-* Savings rate.
-* Remaining category budget.
-* Net travel expenses.
-* Monthly financial performance and historical trends.
+The challenge was not simply recording transactions. It was creating a clearer way to understand and organize financial life.
 
-Technology Stack
+## 2. The Solution
 
-* React
-* TanStack Start
-* TypeScript
-* Tailwind CSS
-* Recharts
-* PostgreSQL
+AVYRO brings different aspects of personal financial management into a single platform.
 
-Product Development
+Its core capabilities include:
 
-AVYRO is an independent product initiative involving product definition, business rules, interface design, workflow structuring, and iterative development with AI-assisted tools.
+- **Financial Management:** income, expenses, transfers, and transaction history.
+- **Recurring Transactions:** structured management of scheduled financial commitments.
+- **Installment Tracking:** organization of purchases and future payment obligations.
+- **Budget Planning:** category-based budgets and spending analysis.
+- **Travel Management:** organization and analysis of travel-related expenses.
+- **Receivables:** tracking amounts owed by other people, including partial repayments.
+- **Financial Insights:** historical comparisons, indicators, and interactive visualizations.
+- **Personalization:** configurable dashboard cards and user preferences.
 
-Privacy & Demo Data
+## 3. Product Thinking & Business Rules
 
-This public repository is intended for portfolio and demonstration purposes.
+A central part of AVYRO's development was defining how financial information should be interpreted.
 
-All financial information presented in the public demo is fictional. No personal financial records or sensitive user information are included.
+Some examples of product decisions:
 
-Project Status
+- Monthly available funds represent income minus expenses for the selected month, rather than the user's total bank balance.
+- Scheduled transactions are distinguished from completed financial movements.
+- Receivables are tracked separately from regular income.
+- Asset balances are managed independently from monthly cash flow.
+- Installments and recurring expenses require consistent rules to preserve historical records.
 
-Under development.
+These decisions help ensure that the interface communicates financial information accurately instead of simply displaying numbers.
+
+## 4. Technology Stack
+
+- React
+- TypeScript
+- TanStack Router
+- Tailwind CSS
+- Recharts
+- Lovable Cloud
+- PostgreSQL-based database infrastructure
+
+Development involved AI-assisted tools alongside iterative implementation, technical review, and product decision-making.
+
+## 5. Product Development
+
+AVYRO was developed through an iterative process involving:
+
+- Problem identification and product definition.
+- Feature discovery and requirements organization.
+- Business rule definition.
+- Interface and user experience decisions.
+- Implementation and refinement.
+- Testing and troubleshooting.
+- Continuous product evolution.
+
+The project demonstrates the intersection of product thinking, operational organization, technology, and AI-assisted development.
+
+## 6. Product Evolution
+
+The project evolved into two distinct environments:
+
+**AVYRO Personal**
+
+The original application, developed around individual financial management needs and used as the foundation for the product's business rules and experience.
+
+**AVYRO Friends**
+
+An independent multi-user version created to explore the transition from a personal application to a product that can serve different users with separate accounts and financial data.
+
+This version is being introduced to a small group of users for practical feedback and further evaluation.
+
+## 7. Privacy & Demonstration
+
+This repository is intended for portfolio and demonstration purposes.
+
+- All demonstration financial records must be fictional.
+- No personal financial records, credentials, or private user information are included.
+- The portfolio documentation focuses on product decisions, architecture, development, and learning outcomes.
+
+## 8. Project Status
+
+**Active development and user validation.**
+
+AVYRO continues to evolve through feature improvements, usability refinements, and feedback from real-world usage.
+
+---
+
+**Built as an independent product initiative by Vinícius Scardua.**
